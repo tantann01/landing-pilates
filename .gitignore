@@ -1,0 +1,9 @@
+# Raw source photos/videos (unoptimized, huge) - optimized versions live in assets/
+ảnh và video/
+
+# Skill package file - not part of the site
+*.skill
+
+# OS junk
+Thumbs.db
+.DS_Store
